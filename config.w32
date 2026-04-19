@@ -1,0 +1,7 @@
+ARG_ENABLE('numericphp', 'numericphp support', 'no');
+
+if (PHP_NUMERICPHP != 'no') {
+	AC_DEFINE('HAVE_NUMERICPHP', 1, "Define to 1 if the PHP extension 'numericphp' is available.");
+
+	EXTENSION('numericphp', 'numericphp.c', null, '/DZEND_ENABLE_STATIC_TSRMLS_CACHE=1');
+}
