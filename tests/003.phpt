@@ -4,8 +4,8 @@ test2() Basic test
 numericphp
 --FILE--
 <?php
-var_dump(test2());
-var_dump(test2('PHP'));
+var_dump(NumericPHP\test2());
+var_dump(NumericPHP\test2('PHP'));
 ?>
 --EXPECT--
 string(11) "Hello World"

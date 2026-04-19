@@ -4,7 +4,7 @@ test1() Basic test
 numericphp
 --FILE--
 <?php
-$ret = test1();
+$ret = NumericPHP\test1();
 
 var_dump($ret);
 ?>
